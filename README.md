@@ -21,25 +21,6 @@ Atuamos no desenvolvimento de soluções de software com foco em:
 - **Automação:** otimização de processos empresariais.
 - **Integrações:** conexão entre sistemas, serviços e APIs.
 
-## Nossa visão
-
-Construir soluções tecnológicas acessíveis, escaláveis e confiáveis, contribuindo para a transformação digital de empresas no Brasil e na América Latina.
-
-## Engenharia de software
-
-Valorizamos princípios fundamentais no desenvolvimento:
-
-- Clean Code e boas práticas de programação.
-- Arquitetura modular e escalável.
-- Segurança e integridade dos dados.
-- Código reutilizável e sustentável.
-- Documentação e padronização.
-- Integrações por APIs.
-
-## Nosso ecossistema
-
-Estamos construindo um ecossistema de soluções para atender diferentes necessidades empresariais, com foco em integração, produtividade e escalabilidade.
-
 ## Onde estamos
 
 🇧🇷 Brasil
