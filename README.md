@@ -30,7 +30,7 @@ Atuamos no desenvolvimento de soluções de software com foco em:
 ---
 
 <p align="center">
-  **SENARD SOFTWARE**
+  <strong>SENARD SOFTWARE</strong>
   <br/>
   Tecnologia que impulsiona negócios.
 </p>
